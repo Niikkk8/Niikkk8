@@ -1,30 +1,45 @@
-<h1 align="center">Hi, I'm Niket</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# Niket Shah
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=niikkk8&label=Profile%20views&color=0e75b6&style=flat" alt="niikkk8" /> </p>
+**AI & Full-Stack Product Engineer**
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=niikkk8" alt="niikkk8" /></a> </p>
+I build AI products that make it to production. Based in Ahmedabad, India, I work across AI and full-stack engineering, and I am currently building scri8e, a permission-aware retrieval system for company knowledge. I began freelancing in 2022 and have spent the years since shipping real products for real users.
 
-- 🌱 I’m currently learning **React in depth**
+My focus is making AI genuinely useful inside organizations, with particular attention to the difficult production problems, such as permission-aware retrieval, rather than surface-level demonstrations.
 
-- 👨‍💻 All of my projects are available at [https://niket.dev](https://niket.dev/)
+---
 
-- 💬 Ask me about **Java, Javascript, React**
+## What I Build
 
-- 📫 How to reach me **shahniket643@gmail.com**
+- **AI / LLM Applications:** Retrieval-augmented generation, permission-aware retrieval, embeddings, and agentic systems built for production.
+- **Full-Stack Products:** End-to-end TypeScript, with React and Next.js on the front end and Node.js and Python on the back end.
+- **User-Facing Software:** A focus on measurable outcomes, users and revenue, over architecture for its own sake.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/niket/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/niket-shah-64713b243/" height="30" width="40" /></a>
-<a href="https://instagram.com/niikk.8" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="niikk.8" height="30" width="40" /></a>
-<a href="https://discord.gg/@nik8" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="@nik8" height="30" width="40" /></a>
-</p>
+## Selected Achievements
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+- Five-time hackathon winner, including a NASA Space Apps global nomination and the HACKaMINeD 2025 overall win.
+- Built PetPoojaAI, a restaurant AI system that delivered approximately 45x return on investment.
+- Helped scale a Windows desktop application from 16,000 to over 200,000 users.
+- Building scri8e, a company knowledge assistant that answers questions across internal documents while respecting each user's access permissions.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=niikkk8&show_icons=true&locale=en&layout=compact" alt="niikkk8" /></p>
+## Current Focus
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=niikkk8&show_icons=true&locale=en" alt="niikkk8" /></p>
+- Building scri8e (permission-aware retrieval).
+- Additional work available at [niket.dev](https://niket.dev).
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=niikkk8&" alt="niikkk8" /></p>
+## Technical Skills
+
+**Languages:** TypeScript, JavaScript, Python  
+**Frontend:** React, Next.js  
+**Backend:** Node.js, PostgreSQL, Supabase  
+**AI / ML:** RAG, pgvector, embeddings, CLIP  
+**Mobile:** React Native, Expo  
+**Desktop:** Electron
+
+## Contact
+
+I am open to interesting AI and development work and collaborations. If you are building something that needs to go from idea to a shipped product, I would be glad to hear from you.
+
+- **Email:** [shahniket643@gmail.com](mailto:shahniket643@gmail.com)
+- **Website:** [niket.dev](https://niket.dev)
+- **LinkedIn:** [linkedin.com/in/niket](https://linkedin.com/in/niket)
+- **Instagram:** [instagram.com/niket.dev](https://instagram.com/niket.dev)
