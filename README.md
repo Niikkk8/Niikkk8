@@ -8,6 +8,15 @@ My focus is making AI genuinely useful inside organizations, with particular att
 
 ---
 
+## Recently shipped
+
+- **[Would This Win?](https://wouldthiswin.com)** ([code](https://github.com/Niikkk8/wouldthiswin)). AI judges check a hackathon repo's claims against its code and question you on the clock. A finding only counts if the model quotes a line that really exists.
+- **Cafe chain operations and billing**, built solo. Two Next.js apps on one Postgres database: daily close and profit per outlet on one side, table billing, kitchen tokens and thermal printing on the other.
+- **[YearWith](https://myyearwith.com)**. A private year in review for every customer of a shop. Orders are parsed in the browser, so customer data stays on the device.
+- **Desktop app rebuild** (at ByteHint). Sole core developer on a ground-up rewrite: Electron, a Windows service, Express and MongoDB on AWS.
+
+---
+
 ## What I Build
 
 - **AI / LLM Applications:** Retrieval-augmented generation, permission-aware retrieval, embeddings, and agentic systems built for production.
